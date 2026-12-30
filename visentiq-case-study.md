@@ -92,7 +92,7 @@ flowchart LR
 
 **Challenge:** Technically functional software is not automatically ready for external customer testing.
 
-**Decision:** I approved a separately scoped, protected internal rehearsal with fictional data and defined acceptance criteria. External access remained subject to separate approval and governance requirements.
+**Decision:** My business partner and I approved a separately scoped, protected internal rehearsal with fictional data and defined acceptance criteria. External access remained subject to separate approval and governance requirements.
 
 **Outcome:** The reviewed deployment was verified against its source version, fictional scenarios were exercised and access and data-handling restrictions were checked.
 
