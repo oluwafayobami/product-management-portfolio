@@ -28,6 +28,8 @@ Our research included a separate 10-response survey pilot and 78 main-study resp
 
 The findings indicated recurring challenges around customer acquisition, unclear marketing direction and turning advice into practical execution. Prioritised action planning and identifying messaging gaps were among the most valued proposed capabilities.
 
+![Bar chart of research sample sizes: 78 main-study responses, 74 retained for core analysis, and a separate pilot of 10.](assets/research-sample.svg)
+
 These were exploratory, targeted samples, not representative estimates of UK SME demand. Some participants appeared in both survey rounds; the research supports further validation, not product-market fit or paying-customer claims.
 
 ## From insight to product strategy
@@ -51,6 +53,16 @@ We deferred functionality that was not essential to testing the initial value pr
 
 **Outcome:** A bounded planning experience was implemented and tested against fictional scenarios including limited-resource and zero-capacity cases.
 
+```mermaid
+flowchart LR
+    A["Business declares<br/>available capacity"] --> B{"Do the work's<br/>requirements and<br/>dependencies fit?"}
+    B -- Yes --> C["Include in<br/>the plan"]
+    B -- No --> D["Give guidance<br/>or defer the work"]
+    A -. "zero capacity" .-> D
+```
+
+*Illustrative summary of the approved rule, not a system diagram.*
+
 ### 2. Reduce unnecessary user friction
 
 **Challenge:** A product review demonstrated that editing unrelated information unnecessarily reopened a readiness assessment.
@@ -58,6 +70,22 @@ We deferred functionality that was not essential to testing the initial value pr
 **Decision:** I approved a targeted change to preserve valid answers when unrelated information changed, while requiring reassessment when relevant information became outdated.
 
 **Outcome:** The change was merged after the automated regression suite passed. This is implementation-verification evidence, not measured customer satisfaction.
+
+```mermaid
+flowchart LR
+    subgraph Before
+        direction LR
+        B1["Edit unrelated<br/>information"] --> B2["Readiness assessment<br/>reopened"]
+    end
+    subgraph After
+        direction LR
+        A1["Edit information"] --> A2{"Relevant to the<br/>assessment?"}
+        A2 -- No --> A3["Valid answers<br/>preserved"]
+        A2 -- Yes --> A4["Reassessment<br/>required"]
+    end
+```
+
+*Illustrative summary of the approved change.*
 
 ### 3. Separate internal validation from customer release
 
@@ -104,7 +132,12 @@ These are planned measures, not achieved customer outcomes. Commercial adoption,
 
 These are simplified, reconstructed summaries of real work, not copies of internal requirements, test logs, source code or research records.
 
-**Product journey:** Business context → Assessment → Findings → Prioritised work → Feasible plan.
+**Product journey**
+
+```mermaid
+flowchart LR
+    A["Business<br/>context"] --> B["Assessment"] --> C["Findings"] --> D["Prioritised<br/>work"] --> E["Feasible<br/>plan"]
+```
 
 | Requirement | Example acceptance criterion | Evidence status |
 | --- | --- | --- |
