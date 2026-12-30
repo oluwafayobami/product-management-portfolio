@@ -13,11 +13,13 @@
 
 | Verified scenario | Expected result | Observed result |
 | --- | --- | --- |
-| Unauthorised access | Denied | Passed |
-| Legacy data-saving routes | Blocked | Passed |
-| Eligible fictional Email rehearsal | Exactly one setup task | Passed |
-| Skip Email rehearsal | No setup task | Passed |
-| Zero-hours case | No executable plan | Passed |
+| Unauthorised access | Denied | Passed. Page, API and image asset all denied without the correct access code |
+| Deployed build matches the reviewed package | Match | Passed. Source commit and artifact fingerprint matched the reviewed package |
+| Legacy data-saving routes | Blocked | Passed. Only the assessment and its assets were served; legacy and data-saving routes were blocked |
+| Eligible fictional Email rehearsal | Exactly one setup task | Passed. One 30-minute, £0 setup task was added; the rest of the plan was unchanged |
+| Skip Email rehearsal | No setup task | Passed. No Email setup task appeared in the plan |
+| Zero-hours case | No executable plan | Passed. Readiness guidance returned; zero actions generated |
+| Invalid weekly-hours value | Rejected | Passed. The request was rejected with an error |
 
 ## What this does not show
 - It is one run on one date, against one build.

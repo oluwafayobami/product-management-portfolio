@@ -20,11 +20,11 @@ Team and agency workflows, accounts and saved profiles, action tracking, benchma
 | ID | Requirement | Priority |
 | --- | --- | --- |
 | R1 | A short assessment produces ranked findings | Must |
-| R2 | Planning is a separate, clearly labelled step from the assessment | Must |
+| R2 | Planning is optional and separate: only users who ask for a plan move on to a clearly labelled planning step | Must |
 | R3 | The user gives two figures: realistic weekly hours for marketing, and the extra monthly budget they can realistically make available | Must |
 | R4 | Recommend work only when its time, cost and dependencies fit the declared resources; unsupported work is deferred with guidance | Must |
 | R5 | Zero hours means no plan, only honest guidance, even if a budget is given, because budget alone does not create capacity | Must |
-| R5a | Some hours but no budget means only genuinely zero-cost actions; low but non-zero capacity means a smaller feasible plan, never padding | Must |
+| R5a | Some hours but no budget means only genuinely zero-cost actions; low but non-zero capacity means a smaller plan if feasible work exists, otherwise guidance only; never padding | Must |
 | R6 | Results are explainable and repeatable (same inputs, same output) | Must |
 | R7 | Valid answers survive unrelated edits; relevant changes prompt reassessment | Should |
 
