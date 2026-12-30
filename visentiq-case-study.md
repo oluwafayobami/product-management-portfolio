@@ -121,7 +121,7 @@ These are simplified, reconstructed summaries of real work, not copies of intern
 | Defined functional scenarios checked | Complete |
 | Regression verification for the reviewed change | Complete |
 | Private deployment source/version verified | Complete |
-| External participant privacy and access clearance | Pending |
+| External participant testing | Requires separate privacy and access approval before it starts |
 
 A successful internal rehearsal is not evidence of customer adoption, production release or legal compliance.
 
