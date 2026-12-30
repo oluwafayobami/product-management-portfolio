@@ -21,7 +21,7 @@ A portfolio of product and commercial work covering customer discovery, product 
 
 ### Business context and problem
 
-Rainbow Chaussure Plus operated a fashion e-commerce business with a catalogue of around 1,000 SKUs and handled nearly 500 orders. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier coordination and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
+Rainbow Chaussure Plus operated a fashion e-commerce business with a catalogue of around 1,000 SKUs and handled over 500 orders per year. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier coordination and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
 
 ### My contribution
 
