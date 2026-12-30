@@ -5,6 +5,14 @@
 **Sector:** B2B SaaS · Small business · Marketing technology  
 **Stage:** Early-stage development and controlled internal validation
 
+## Summary
+
+- **Role:** Product Manager on an early-stage B2B SaaS product. I own product delivery and technical verification within the strategy agreed with the product owner.
+- **Problem:** Small businesses with limited time and budget need to know where to focus their marketing effort and what they can realistically do.
+- **Key decisions:** Recommend only feasible work; preserve valid answers when unrelated information changes; keep internal validation separate from customer release.
+- **Verified so far:** Exploratory research (78 responses, 74 retained) shaped a narrower MVP. Planning was tested against fictional scenarios, including zero-capacity cases. A targeted fix was merged after the automated regression suite passed. A protected internal preview was verified against its source version.
+- **Not yet established:** Customer adoption, revenue and retention.
+
 ## Product context
 
 Visentiq is a marketing decision and planning product designed to help small businesses identify where to focus their efforts and translate insights into practical work. Business owners with limited time and budgets need to understand which activities deserve their attention, why they matter, and what they can realistically accomplish.
@@ -13,14 +21,7 @@ Visentiq is a marketing decision and planning product designed to help small bus
 
 I own product delivery and technical verification within the strategy agreed with the product owner, collaborating on major roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, business rules, user journeys, agreeing acceptance criteria with the product owner, commissioning technical reviews, testing and release readiness.
 
-I contribute to research interpretation, competitive analysis and product governance. Development and technical review involve AI-assisted workflows, so the split below is explicit.
-
-| Mine | AI-assisted |
-| --- | --- |
-| Defined feature scope and agreed expected behaviour with the product owner | Helped develop proposals and compare options |
-| Made product and release decisions jointly with the product owner | Reviewed the implementation and flagged issues; I decided what to act on |
-| Set up and tested a protected internal preview, including access controls | Guided setup and checked the deployed configuration |
-| Tested fictional end-to-end scenarios by hand and checked the results against expected behaviour | Helped troubleshoot errors and check outputs |
+I contribute to research interpretation, competitive analysis and product governance. AI-assisted tools are used in development and review; the split is set out under Product delivery below.
 
 ## Discovery and problem validation
 
@@ -103,6 +104,17 @@ flowchart LR
 - Backlog reconciliation with implementation evidence.
 - Hands-on internal product testing.
 - Deployment and release-readiness verification.
+
+### Working with AI-assisted tools
+
+Development and technical review involve AI-assisted workflows, so the split is explicit.
+
+| Mine | AI-assisted |
+| --- | --- |
+| Defined feature scope and agreed expected behaviour with the product owner | Helped develop proposals and compare options |
+| Made product and release decisions jointly with the product owner | Reviewed the implementation and flagged issues; I decided what to act on |
+| Set up and tested a protected internal preview, including access controls | Guided setup and checked the deployed configuration |
+| Tested fictional end-to-end scenarios by hand and checked the results against expected behaviour | Helped troubleshoot errors and check outputs |
 
 My technical exposure includes GitHub, Cloudflare and Supabase-based infrastructure through product ownership, AI-assisted development and verification.
 
