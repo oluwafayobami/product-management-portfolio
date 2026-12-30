@@ -1,0 +1,127 @@
+# Visentiq | From product discovery to MVP validation
+
+**Role:** Product Manager  
+**Period:** May 2026 – Present  
+**Sector:** B2B SaaS · Small business · Marketing technology  
+**Stage:** Early-stage development and controlled internal validation
+
+## Product context
+
+Visentiq is a marketing decision and planning product designed to help small businesses identify where to focus their efforts and translate insights into practical work. Business owners with limited time and budgets need to understand which activities deserve their attention, why they matter, and what they can realistically accomplish.
+
+## My contribution
+
+I own product and technical delivery within the agreed product strategy, collaborating on major roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, business rules, user journeys, acceptance criteria, technical reviews, testing and release readiness.
+
+I contribute to research interpretation, competitive analysis and product governance. Development and technical review involve AI-assisted workflows; I distinguish my product decisions, approvals and hands-on checks from automated or assisted implementation work.
+
+## Discovery and problem validation
+
+Our research included a separate 10-response survey pilot and 78 main-study responses, with 74 operating-business responses retained for core analysis.
+
+The findings indicated recurring challenges around customer acquisition, unclear marketing direction and turning advice into practical execution. Prioritised action planning and identifying messaging gaps were among the most valued proposed capabilities.
+
+These were exploratory, targeted samples, not representative estimates of UK SME demand. Some participants appeared in both survey rounds; the research supports further validation, not product-market fit or paying-customer claims.
+
+## From insight to product strategy
+
+I helped translate research findings into controlled requirements, a narrower development roadmap and a structured assessment-to-plan journey.
+
+We separated two development horizons:
+
+- **Initial MVP:** Test whether the core assessment, recommendations and planning experience is understandable and useful.
+- **Commercial product:** Progressively introduce broader capabilities when customer evidence and operational readiness support them.
+
+We deferred functionality that was not essential to testing the initial value proposition.
+
+## Three product decisions
+
+### 1. Prioritise feasible work over feature volume
+
+**Challenge:** A recommendation can be relevant but unrealistic for a business with limited time or budget.
+
+**Decision:** We jointly approved a resource-aware planning approach. Work should be recommended only when its requirements and dependencies can reasonably be met. Where constraints prevent execution, provide appropriate guidance or defer work rather than inventing a plan.
+
+**Outcome:** A bounded planning experience was implemented and tested against fictional scenarios including limited-resource and zero-capacity cases.
+
+### 2. Reduce unnecessary user friction
+
+**Challenge:** A product review demonstrated that editing unrelated information unnecessarily reopened a readiness assessment.
+
+**Decision:** I approved a targeted change to preserve valid answers when unrelated information changed, while requiring reassessment when relevant information became outdated.
+
+**Outcome:** The change was merged following regression testing. Recorded validation included 1,168 passing automated tests across 83 files. This is implementation-verification evidence, not measured customer satisfaction.
+
+### 3. Separate internal validation from customer release
+
+**Challenge:** Technically functional software is not automatically ready for external customer testing.
+
+**Decision:** I approved a separately scoped, protected internal rehearsal with fictional data and defined acceptance criteria. External access remained subject to separate approval and governance requirements.
+
+**Outcome:** The reviewed deployment was verified against its source version, fictional scenarios were exercised and access and data-handling restrictions were checked.
+
+## Product delivery and technical collaboration
+
+- Version-controlled product requirements, specifications and decision records.
+- Translation of product requirements into business rules, validation and edge cases.
+- Pull request reviews against approved product behaviour.
+- Backlog reconciliation with implementation evidence.
+- Hands-on internal product testing.
+- Deployment and release-readiness verification.
+
+My technical exposure includes GitHub, Cloudflare and Supabase-based infrastructure through product ownership, AI-assisted development and verification.
+
+## Outcomes and measures of success
+
+### Verified progress
+
+- Completed primary market research and established an initial target market.
+- Defined a controlled MVP and prioritised its core capabilities.
+- Progressed from research and specifications to a testable, protected product preview.
+- Established documented product decisions and verification processes.
+- Completed internal functional checks and identified dependencies before external validation.
+
+### Future validation measures
+
+| Measure | How it would be assessed |
+| --- | --- |
+| Assessment completion | Completed assessments / assessment starts |
+| Unaided understanding | Observed users correctly explaining the output without coaching |
+| Recommendation usefulness | Relevant user feedback and observed choices |
+| Real-world action completion | Completed supported actions and recorded blockers |
+| Pilot conversion and retention | Paid adoption and repeat usage, measured after rollout |
+
+These are planned measures, not achieved customer outcomes. Commercial adoption, revenue growth and retention have not yet been established.
+
+## Selected portfolio artefacts
+
+These are simplified, reconstructed summaries of real work, not copies of internal requirements, test logs, source code or research records.
+
+**Product journey:** Business context → Assessment → Findings → Prioritised work → Feasible plan.
+
+| Requirement | Example acceptance criterion | Evidence status |
+| --- | --- | --- |
+| Respect available resources | Recommended work fits declared capacity; unsupported work is deferred. | Bounded fictional scenarios exercised. |
+| Preserve valid user input | Unrelated edits do not unnecessarily reset completed answers. | Targeted fix merged and regression-tested. |
+| Revalidate changed information | Relevant changes invalidate outdated results and prompt appropriate reassessment. | Product rule and regression verification recorded. |
+| Protect internal rehearsal data | Internal scenarios use fictional data in a protected preview. | Internal access and data-handling checks recorded. |
+
+### Release-readiness summary
+
+| Check | Status within approved internal scope |
+| --- | --- |
+| Scope and requirements reviewed | Complete |
+| Defined functional scenarios checked | Complete |
+| Regression verification for the reviewed change | Complete |
+| Private deployment source/version verified | Complete |
+| External participant privacy and access clearance | Pending |
+
+A successful internal rehearsal is not evidence of customer adoption, production release or legal compliance.
+
+## Reflection
+
+Building Visentiq has strengthened my ability to connect customer discovery, commercial strategy, structured requirements and technical execution. A product must be judged not only by whether it functions as specified, but by whether it helps customers make better decisions.
+
+[Back to portfolio](README.md)
+
+*This case study presents selected professional contributions without disclosing proprietary logic, private source code, participant-level research or sensitive operational information.*
