@@ -8,8 +8,8 @@
 Planning needs to know how much marketing work a business can really do. An earlier design asked for provider type, provider status and separate provider hours alongside internal time.
 
 ## Evidence
-- The target cohort has no substantial in-house marketing function; agency use was uncommon in the research (2 of 74 core respondents).
-- Cost, time and complexity were material barriers; 47.4% of the full sample were one-person businesses.
+- The target cohort has no substantial in-house marketing function; 2 of 74 core respondents selected a marketing agency as a current approach.
+- Cost, time and complexity were material barriers; 37 of the 78 main-study respondents (47.4%) were one-person businesses.
 - Feasibility mainly needs one reliable figure: time available.
 
 ## Options considered
@@ -23,7 +23,7 @@ Planning needs to know how much marketing work a business can really do. An earl
 Option B: one exact figure for the weekly marketing time the business can genuinely rely on over the next 90 days.
 
 ## Consequences
-Simpler setup and clearer plans. Team and provider-aware planning is deferred, not rejected. Exact field rules (limits, zero handling) are decided separately.
+Simpler setup and clearer plans. Budget is captured separately, as an affordability limit. Team and provider-aware planning is deferred, not rejected. Exact field rules (limits, zero handling) are decided separately.
 
 ## Revisit when
 New evidence shows more complex organisations using the product, or both partners approve a later, versioned expansion.

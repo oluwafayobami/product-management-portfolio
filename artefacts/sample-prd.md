@@ -21,9 +21,10 @@ Team and agency workflows, accounts and saved profiles, action tracking, benchma
 | --- | --- | --- |
 | R1 | A short assessment produces ranked findings | Must |
 | R2 | Planning is a separate, clearly labelled step from the assessment | Must |
-| R3 | The user gives one figure: realistic weekly hours for marketing | Must |
-| R4 | Recommended work fits that capacity; unsupported work is deferred with guidance | Must |
-| R5 | Where capacity is too low for a plan, say so rather than padding it | Must |
+| R3 | The user gives two figures: realistic weekly hours for marketing, and the extra monthly budget they can realistically make available | Must |
+| R4 | Recommended work fits both; unsupported work is deferred with guidance | Must |
+| R5 | Zero hours means no plan, only honest guidance, even if a budget is given, because budget alone does not create capacity | Must |
+| R5a | Some hours but no budget means only genuinely zero-cost actions; low but non-zero capacity means a smaller feasible plan, never padding | Must |
 | R6 | Results are explainable and repeatable (same inputs, same output) | Must |
 | R7 | Valid answers survive unrelated edits; relevant changes prompt reassessment | Should |
 
@@ -32,6 +33,6 @@ Team and agency workflows, accounts and saved profiles, action tracking, benchma
 - **Later:** completion rate, usefulness ratings, actions completed, pilot conversion and retention (not yet measured).
 
 ## 7. Risks and open questions
-- Users may overstate their available time. Mitigation: wording that asks for time they can "genuinely rely on".
+- Users may overstate their available time or budget. Mitigation: wording that asks for what they can "genuinely rely on". Budget is treated as an affordability limit, not a spending target, so some may stay unallocated.
 - Findings in areas such as positioning need direct evidence, not guesses from the assessment alone.
 - Privacy and access approval is required before any external testing.
