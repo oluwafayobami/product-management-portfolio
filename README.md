@@ -6,7 +6,7 @@ A portfolio of product and commercial work covering customer discovery, product 
 
 ## At a glance
 
-- Ran an e-commerce business (2018–2022) with around 1,000 SKUs and over 500 orders per year.
+- Ran an e-commerce business (2018–2022). Recovered, partial invoice records show 183 distinct invoice references between April 2020 and June 2021.
 - Used a 78-response exploratory survey (74 retained) to help narrow the Visentiq MVP; it is not a demand estimate.
 - Took Visentiq from research to a protected internal preview, verified with fictional scenarios.
 
@@ -37,9 +37,19 @@ Reconstructed, simplified examples of how I work. Not copies of internal documen
 
 ### Business context and problem
 
-Rainbow Chaussure Plus operated a fashion e-commerce business with a catalogue of around 1,000 SKUs and handled over 500 orders per year. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier coordination and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
+Rainbow Chaussure Plus operated a fashion e-commerce business. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier coordination and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
+
+### Documented commercial activity
+
+Historical invoice exports recovered from the business contain **183 distinct invoice numbers dated between April 2020 and June 2021**. I use this only as evidence of the scale of real trading.
+
+- It comes from four overlapping exports, which I deduplicated. The exports are partial historical records, not a complete sales ledger, and they cover only part of the period I ran the business (August 2018 – September 2022).
+- An invoice reference is not necessarily a completed order, a paid transaction or a unique customer, and I make no such claim.
+- No customer details, individual invoices or financial records are published.
 
 ### My contribution
+
+These describe what I worked on. The recovered records show activity, not the effect of these changes.
 
 - Simplified the checkout journey by reducing the number of steps.
 - Improved order tracking and introduced automation into order workflows.
@@ -86,7 +96,11 @@ Useful guardrails include payment errors, duplicate orders, fulfilment delays an
 
 ### Outcome and evidence boundary
 
-The improvements above reflect my experience at Rainbow. The catalogue and order figures above are approximate scale indicators. Historic performance figures (conversion, revenue growth, time saved) are not included here because the original measurement baselines and calculation methods have not yet been reconciled. No customer records or financial reports are published.
+**Documented:** 183 distinct invoice references between April 2020 and June 2021, from partial, overlapping historical exports (see above).
+
+**My contribution, not measured:** the checkout, order-tracking and automation improvements are described from my experience. The recovered records do not include checkout analytics, so I have not calculated conversion, revenue growth or time saved, and I do not claim any.
+
+**Next step:** the measurement framework above shows how those outcomes would be assessed once reconciled records exist. No customer records or financial reports are published.
 
 ### Skills demonstrated
 
