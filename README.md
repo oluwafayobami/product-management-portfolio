@@ -1,8 +1,17 @@
 # Product Management Portfolio
 
-**Oluwafayobami Aiyegbusi | Product Manager | Commercial Strategy & Digital Delivery**
+**Oluwafayobami Aiyegbusi | Product Manager | B2B SaaS & Digital Delivery**
 
-This portfolio brings together real commercial experience and clearly labelled practice projects. It focuses on customer problems, product decisions, delivery and measurable outcomes. Confidential company material and personal customer data are excluded.
+A portfolio of real product and commercial work covering customer discovery, product strategy, business analysis, prioritisation, requirements, delivery and validation. Retrospective examples and future measures are explicitly labelled; confidential company material and personal customer data are excluded.
+
+## Selected work
+
+| Case study | Focus | Stage |
+| --- | --- | --- |
+| [Visentiq — From discovery to MVP validation](visentiq-case-study.md) | B2B SaaS, research-led scope, product decisions, technical delivery and release readiness | Early-stage product, internal validation |
+| [Rainbow Chaussure Plus — Checkout and order operations](#case-study-01-rainbow-chaussure-plus) | E-commerce, customer journeys, order tracking, automation and commercial metrics | Historical commercial experience |
+
+**Start with [Visentiq](visentiq-case-study.md)** for evidence of product ownership, documented trade-offs, requirements and release verification. The case includes a reconstructed journey, acceptance criteria and an internal release-readiness summary.
 
 ## Case study 01: Rainbow Chaussure Plus
 
@@ -66,10 +75,6 @@ The improvements above reflect my experience at Rainbow. Historic performance fi
 ### Skills demonstrated
 
 Customer journey analysis, commerce and operational improvement, problem definition, prioritisation, payment workflows, stakeholder coordination, and product metric design.
-
-## Case study 02: Fictional SaaS product lab
-
-A separate, explicitly fictional product exercise will demonstrate discovery, specifications, backlog management, prototype development, UAT and release decisions. This is planned work, not a shipped commercial product.
 
 ---
 
