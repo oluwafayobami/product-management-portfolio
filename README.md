@@ -19,7 +19,14 @@ A portfolio of product and commercial work covering customer discovery, product 
 
 **Start with [Visentiq](visentiq-case-study.md)** for evidence of product ownership, documented trade-offs, requirements and release verification. The case includes a reconstructed journey, acceptance criteria and an internal release-readiness summary.
 
-**Product artefacts:** a [sample PRD, prioritised backlog, decision record and UAT checklist](artefacts/README.md), reconstructed and simplified.
+## Product artefacts
+
+Reconstructed, simplified examples of how I work. Not copies of internal documents.
+
+- [Sample PRD](artefacts/sample-prd.md)
+- [Prioritised backlog](artefacts/sample-backlog.md)
+- [Product decision record](artefacts/sample-decision-record.md)
+- [UAT checklist](artefacts/sample-uat-checklist.md)
 
 ## Case study 01: Rainbow Chaussure Plus
 

@@ -1,6 +1,6 @@
 # Sample UAT checklist: protected internal preview
 
-*Reconstructed portfolio example. A template: results are left blank. Fictional data only. This checklist covers the main assessment-to-plan preview; experimental features are tested separately and are not part of it.*
+*Reconstructed portfolio example. A template: results are left blank. Fictional data only. The scenario table covers the main assessment-to-plan preview; an experimental build is tested separately (see the comparison below).*
 
 | ID | Scenario | Steps (summary) | Expected | Result | Tester / date |
 | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,20 @@
 | E2 | Relevant edit prompts reassessment | Change information the result depends on | Outdated result flagged; reassessment prompted | | |
 | F1 | Error recovery | Trigger a generic error mid-flow; reopen in a new tab | Original assessment recoverable with answers intact | | |
 | G1 | Data handling | Review all inputs used | Fictional data only; no real participant data | | |
+
+## Expected differences between two separate builds
+
+These are two distinct builds with different approved purposes. They are not one release, and neither is customer-tested functionality.
+
+| Scenario | Owner-session preview | Experimental Email rehearsal |
+| --- | --- | --- |
+| Approved access | Access granted | Access granted |
+| Unauthorised access | Blocked | Blocked |
+| Eligible Email case | No setup task | One setup task, subject to eligibility and capacity |
+| Email skipped | No setup task | No setup task |
+| Zero available hours | Readiness guidance only | Readiness guidance only |
+
+The scenario table above tests the owner-session preview only.
 
 ## Release readiness
 | Check | Status |

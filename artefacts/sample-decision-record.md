@@ -8,8 +8,8 @@
 Planning needs to know how much marketing work a business can really do. An earlier design asked for provider type, provider status and separate provider hours alongside internal time.
 
 ## Evidence
-- The target cohort has no substantial in-house marketing function; 2 of 74 core respondents selected a marketing agency as a current approach.
-- Cost, time and complexity were material barriers; 37 of the 78 main-study respondents (47.4%) were one-person businesses.
+- The target cohort has no substantial in-house marketing function; 2/74 core respondents (2.7%) selected a marketing agency as a current approach.
+- Cost, time and complexity were material barriers; 37/78 main-study respondents (47.4%) were one-person businesses.
 - Feasibility mainly needs one reliable figure: time available.
 
 ## Options considered
