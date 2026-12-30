@@ -57,7 +57,7 @@ We deferred functionality that was not essential to testing the initial value pr
 
 **Decision:** I approved a targeted change to preserve valid answers when unrelated information changed, while requiring reassessment when relevant information became outdated.
 
-**Outcome:** The change was merged following regression testing. The automated regression suite passed. This is implementation-verification evidence, not measured customer satisfaction.
+**Outcome:** The change was merged after the automated regression suite passed. This is implementation-verification evidence, not measured customer satisfaction.
 
 ### 3. Separate internal validation from customer release
 
