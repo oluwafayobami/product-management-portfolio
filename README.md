@@ -1,8 +1,8 @@
 # Product Management Portfolio
 
-**Ayobami (Oluwafayobami) Aiyegbusi | Product Manager | B2B SaaS & Digital Delivery**
+**Ayobami (Oluwafayobami) Aiyegbusi | Product Manager | B2B SaaS | Product strategy, requirements and delivery**
 
-A portfolio of product and commercial work covering customer discovery, product strategy, business analysis, prioritisation, requirements, delivery and validation. Retrospective examples and planned measures are labelled as such; confidential company material and personal customer data are excluded.
+A portfolio of product and commercial work covering customer discovery, product strategy, prioritisation, requirements and release validation. Retrospective examples and planned measures are labelled as such; confidential company material and personal customer data are excluded.
 
 ## At a glance
 
@@ -18,6 +18,16 @@ A portfolio of product and commercial work covering customer discovery, product 
 | [Rainbow Chaussure Plus — Checkout and order operations](#case-study-01-rainbow-chaussure-plus) | E-commerce, customer journeys, order tracking, automation and commercial metrics | Historical commercial experience |
 
 **Start with [Visentiq](visentiq-case-study.md)** for evidence of product ownership, documented trade-offs, requirements and release verification. The case includes a reconstructed journey, acceptance criteria and an internal release-readiness summary.
+
+## Product artefacts
+
+Reconstructed, simplified examples of how I work. Not copies of internal documents.
+
+- [Sample PRD](artefacts/sample-prd.md)
+- [Prioritised backlog](artefacts/sample-backlog.md)
+- [Product decision record](artefacts/sample-decision-record.md)
+- [UAT checklist](artefacts/sample-uat-checklist.md)
+- [Verified internal test results](artefacts/sample-test-evidence.md)
 
 ## Case study 01: Rainbow Chaussure Plus
 

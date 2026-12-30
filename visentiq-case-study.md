@@ -48,12 +48,12 @@ We deferred functionality that was not essential to testing the initial value pr
 
 *Reconstructed portfolio summary. Research was exploratory and targeted (core sample n=74), not representative of all UK SMEs. Findings are shown beside decisions; a link is claimed only where the records document one.*
 
-| Finding (n=74) | What the study recommended | Approved product decision | Relationship |
+| Research finding (sample stated per row) | What the study recommended | Approved product decision | Relationship |
 | --- | --- | --- | --- |
-| 41 (55.4%) said they do not reach enough potential customers | Frame the problem as decision clarity and prioritisation, not simply "lack of marketing" | Assessment that produces ranked priorities | Consistent with; the decision records do not cite this finding as the reason |
-| 32 (43.2%) valued a prioritised 30/60/90-day plan | Make the 30/60/90 plan a flagship workflow | A separate planning step that produces a deterministic 30/60/90-day plan | Consistent with; the decision records do not cite this finding as the reason |
-| 32 (43.2%) valued identifying positioning and message gaps | Put positioning diagnosis near the front of the product logic | Positioning and message-gap findings in scope, supported by a dedicated message check | Consistent with; the decision records do not cite this finding as the reason |
-| 47.4% of the full sample were one-person businesses; cost, time and complexity were material barriers; agency use was uncommon (2 of 74) | Keep the product easy for very small businesses; tailor to time, budget and capacity | Narrow first release for owner-led service businesses; one aggregate weekly-capacity input; team and agency workflows deferred | **Documented**: the decision cites the study |
+| 41/74 core respondents (55.4%) said they do not reach enough potential customers | Frame the problem as decision clarity and prioritisation, not simply "lack of marketing" | Assessment that produces ranked priorities | Consistent with; the decision records do not cite this finding as the reason |
+| 32/74 (43.2%) valued a prioritised 30/60/90-day plan | Make the 30/60/90 plan a flagship workflow | A separate planning step that produces a deterministic 30/60/90-day plan | Consistent with; the decision records do not cite this finding as the reason |
+| 32/74 (43.2%) valued identifying positioning and message gaps | Put positioning diagnosis near the front of the product logic | Positioning and message-gap findings in scope, supported by a dedicated message check | Consistent with; the decision records do not cite this finding as the reason |
+| 37/78 main-study respondents (47.4%) were one-person businesses; cost, time and complexity were material barriers; 2/74 core respondents (2.7%) selected a marketing agency as a current approach | Keep the product easy for very small businesses; tailor to time, budget and capacity | Narrow first release for owner-led service businesses; one aggregate weekly-capacity input; team and agency workflows deferred | **Documented**: the decision cites the study |
 
 **Prioritised:** diagnosis, ranked priorities, a feasible 30/60/90-day plan.
 **Deferred:** team and provider/agency workflows, accounts and persistent profiles, action tracking, benchmarking.
