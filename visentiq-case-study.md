@@ -29,7 +29,7 @@ Our research included a separate 10-response survey pilot and 78 main-study resp
 
 The findings indicated recurring challenges around customer acquisition, unclear marketing direction and turning advice into practical execution. Prioritised action planning and identifying messaging gaps were among the most valued proposed capabilities.
 
-![Bar chart of research sample sizes: 78 main-study responses, 74 retained for core analysis, and a separate pilot of 10.](assets/research-sample.svg)
+![Bar charts of the top three reported marketing challenges and the top three most valued proposed capabilities among 74 core respondents.](assets/research-findings.svg)
 
 These were exploratory, targeted samples, not representative estimates of UK SME demand. Some participants appeared in both survey rounds; the research supports further validation, not product-market fit or paying-customer claims.
 
@@ -43,6 +43,22 @@ We separated two development horizons:
 - **Commercial product:** Progressively introduce broader capabilities when customer evidence and operational readiness support them.
 
 We deferred functionality that was not essential to testing the initial value proposition.
+
+### From findings to decisions
+
+*Reconstructed portfolio summary. Research was exploratory and targeted (core sample n=74), not representative of all UK SMEs. Findings are shown beside decisions; a link is claimed only where the records document one.*
+
+| Finding (n=74) | What the study recommended | Approved product decision | Relationship |
+| --- | --- | --- | --- |
+| 41 (55.4%) said they do not reach enough potential customers | Frame the problem as decision clarity and prioritisation, not simply "lack of marketing" | Assessment that produces ranked priorities | Consistent with; the decision records do not cite this finding as the reason |
+| 32 (43.2%) valued a prioritised 30/60/90-day plan | Make the 30/60/90 plan a flagship workflow | A separate planning step that produces a deterministic 30/60/90-day plan | Consistent with; the decision records do not cite this finding as the reason |
+| 32 (43.2%) valued identifying positioning and message gaps | Put positioning diagnosis near the front of the product logic | Positioning and message-gap findings in scope, supported by a dedicated message check | Consistent with; the decision records do not cite this finding as the reason |
+| 47.4% of the full sample were one-person businesses; cost, time and complexity were material barriers; agency use was uncommon (2 of 74) | Keep the product easy for very small businesses; tailor to time, budget and capacity | Narrow first release for owner-led service businesses; one aggregate weekly-capacity input; team and agency workflows deferred | **Documented**: the decision cites the study |
+
+**Prioritised:** diagnosis, ranked priorities, a feasible 30/60/90-day plan.
+**Deferred:** team and provider/agency workflows, accounts and persistent profiles, action tracking, benchmarking.
+
+**Caution:** "Recommendations suited to time, budget and capacity" was selected by only 17 of 74 (23.0%) as a top-three capability, so it was not a top-ranked feature request. The capacity decision rests on the barriers and sample profile above, not on that ranking.
 
 ## Three product decisions
 
@@ -143,6 +159,8 @@ These are planned measures, not achieved customer outcomes. Commercial adoption,
 ## Selected portfolio artefacts
 
 These are simplified, reconstructed summaries of real work, not copies of internal requirements, test logs, source code or research records.
+
+Sanitised examples of a PRD, backlog, decision record and UAT checklist are in the [artefacts folder](artefacts/README.md).
 
 **Product journey**
 
