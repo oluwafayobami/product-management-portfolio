@@ -2,7 +2,7 @@
 
 **Oluwafayobami Aiyegbusi | Product Manager | B2B SaaS & Digital Delivery**
 
-A portfolio of real product and commercial work covering customer discovery, product strategy, business analysis, prioritisation, requirements, delivery and validation. Retrospective examples and future measures are explicitly labelled; confidential company material and personal customer data are excluded.
+A portfolio of product and commercial work covering customer discovery, product strategy, business analysis, prioritisation, requirements, delivery and validation. Retrospective examples and planned measures are labelled as such; confidential company material and personal customer data are excluded.
 
 ## Selected work
 
@@ -21,7 +21,7 @@ A portfolio of real product and commercial work covering customer discovery, pro
 
 ### Business context and problem
 
-Rainbow Chaussure Plus operated a fashion e-commerce business with more than 100 SKUs. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier coordination and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
+Rainbow Chaussure Plus operated a fashion e-commerce business with a catalogue of around 1,000 SKUs and handled nearly 500 orders. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier coordination and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
 
 ### My contribution
 
@@ -70,7 +70,7 @@ Useful guardrails include payment errors, duplicate orders, fulfilment delays an
 
 ### Outcome and evidence boundary
 
-The improvements above reflect my experience at Rainbow. Historic performance figures are not included here because the original measurement baselines and calculation methods have not yet been reconciled. No customer records or financial reports are published.
+The improvements above reflect my experience at Rainbow. The catalogue and order figures above are approximate scale indicators. Historic performance figures (conversion, revenue growth, time saved) are not included here because the original measurement baselines and calculation methods have not yet been reconciled. No customer records or financial reports are published.
 
 ### Skills demonstrated
 
