@@ -11,16 +11,16 @@ Visentiq is a marketing decision and planning product designed to help small bus
 
 ## My contribution
 
-I own product delivery and technical verification within the strategy agreed with the product owner, collaborating on major roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, business rules, user journeys, acceptance criteria, technical reviews, testing and release readiness.
+I own product delivery and technical verification within the strategy agreed with the product owner, collaborating on major roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, business rules, user journeys, agreeing acceptance criteria with the product owner, commissioning technical reviews, testing and release readiness.
 
 I contribute to research interpretation, competitive analysis and product governance. Development and technical review involve AI-assisted workflows, so the split below is explicit.
 
 | Mine | AI-assisted |
 | --- | --- |
-| Product requirements, scope and acceptance criteria | Drafting and generating implementation code |
-| Approving product decisions and trade-offs | Producing first-pass tests and documentation |
-| Reviewing pull requests against approved behaviour | Suggesting edge cases for review |
-| Hands-on internal testing and release-readiness checks | |
+| Defined feature scope and agreed expected behaviour with the product owner | Helped develop proposals and compare options |
+| Made product and release decisions jointly with the product owner | Reviewed the implementation and flagged issues; I decided what to act on |
+| Set up and tested a protected internal preview, including access controls | Guided setup and checked the deployed configuration |
+| Tested fictional end-to-end scenarios by hand and checked the results against expected behaviour | Helped troubleshoot errors and check outputs |
 
 ## Discovery and problem validation
 
@@ -99,7 +99,7 @@ flowchart LR
 
 - Version-controlled product requirements, specifications and decision records.
 - Translation of product requirements into business rules, validation and edge cases.
-- Pull request reviews against approved product behaviour.
+- Commissioned AI-assisted implementation reviews, used the findings to inform release decisions, and personally tested agreed product behaviour.
 - Backlog reconciliation with implementation evidence.
 - Hands-on internal product testing.
 - Deployment and release-readiness verification.
