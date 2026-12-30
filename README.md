@@ -4,6 +4,12 @@
 
 A portfolio of product and commercial work covering customer discovery, product strategy, business analysis, prioritisation, requirements, delivery and validation. Retrospective examples and planned measures are labelled as such; confidential company material and personal customer data are excluded.
 
+## At a glance
+
+- Ran an e-commerce business (2018–2022) with around 1,000 SKUs and over 500 orders per year.
+- Used a 78-response exploratory survey (74 retained) to help narrow the Visentiq MVP; it is not a demand estimate.
+- Took Visentiq from research to a protected internal preview, verified with fictional scenarios.
+
 ## Selected work
 
 | Case study | Focus | Stage |
