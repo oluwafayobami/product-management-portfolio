@@ -17,10 +17,10 @@ I contribute to research interpretation, competitive analysis and product govern
 
 | Mine | AI-assisted |
 | --- | --- |
-| Product requirements, scope and acceptance criteria | Drafting and generating implementation code |
-| Approving product decisions and trade-offs | Producing first-pass tests and documentation |
-| Reviewing pull requests against approved behaviour | Suggesting edge cases for review |
-| Hands-on internal testing and release-readiness checks | |
+| Defined feature scope and agreed expected behaviour with the product owner | Helped develop proposals and compare options |
+| Made product and release decisions jointly with the product owner | Reviewed the implementation and flagged issues; I decided what to act on |
+| Set up and tested a protected internal preview, including access controls | Guided setup and checked the deployed configuration |
+| Tested fictional end-to-end scenarios by hand and checked the results against expected behaviour | Helped troubleshoot errors and check outputs |
 
 ## Discovery and problem validation
 
