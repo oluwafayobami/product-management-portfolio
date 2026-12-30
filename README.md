@@ -27,6 +27,7 @@ Reconstructed, simplified examples of how I work. Not copies of internal documen
 - [Prioritised backlog](artefacts/sample-backlog.md)
 - [Product decision record](artefacts/sample-decision-record.md)
 - [UAT checklist](artefacts/sample-uat-checklist.md)
+- [Verified internal test results](artefacts/sample-test-evidence.md)
 
 ## Case study 01: Rainbow Chaussure Plus
 

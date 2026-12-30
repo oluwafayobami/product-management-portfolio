@@ -24,7 +24,7 @@
 
 These are two distinct builds with different approved purposes. They are not one release, and neither is customer-tested functionality.
 
-| Scenario | Owner-session preview | Experimental Email rehearsal |
+| Scenario | Main assessment-to-plan preview | Experimental Email rehearsal |
 | --- | --- | --- |
 | Approved access | Access granted | Access granted |
 | Unauthorised access | Blocked | Blocked |
@@ -32,7 +32,7 @@ These are two distinct builds with different approved purposes. They are not one
 | Email skipped | No setup task | No setup task |
 | Zero available hours | Readiness guidance only | Readiness guidance only |
 
-The scenario table above tests the owner-session preview only.
+The scenario table above tests the main assessment-to-plan preview only.
 
 ## Release readiness
 | Check | Status |
