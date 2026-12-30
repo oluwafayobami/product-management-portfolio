@@ -7,7 +7,7 @@
 
 ## Summary
 
-- **Role:** Product Manager on an early-stage B2B SaaS product. I own product delivery and technical verification, collaborating with my business partner on material product strategy, roadmap, scope and commercial decisions.
+- **Role:** Product Manager on an early-stage B2B SaaS product. I own product delivery and technical verification, collaborating with my partner at Visentiq on material product strategy, roadmap, scope and commercial decisions.
 - **Problem:** Small businesses with limited time and budget need to know where to focus their marketing effort and what they can realistically do.
 - **Key decisions:** Recommend only feasible work; preserve valid answers when unrelated information changes; keep internal validation separate from customer release.
 - **Verified so far:** Exploratory research (78 responses, 74 retained) shaped a narrower MVP. Planning was tested against fictional scenarios, including zero-capacity cases. A targeted fix was merged after the automated regression suite passed. A protected internal preview was verified against its source version.
@@ -19,7 +19,7 @@ Visentiq is a marketing decision and planning product designed to help small bus
 
 ## My contribution
 
-I own product delivery and technical verification, collaborating with my business partner on material product strategy, roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, agreeing acceptance criteria, technical review coordination, product testing and release readiness.
+I own product delivery and technical verification, collaborating with my partner at Visentiq on material product strategy, roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, agreeing acceptance criteria, technical review coordination, product testing and release readiness.
 
 I contribute to research interpretation, competitive analysis and product governance. AI-assisted tools are used in development and review; the split is set out under Product delivery below.
 
@@ -50,7 +50,7 @@ We deferred functionality that was not essential to testing the initial value pr
 
 **Challenge:** A recommendation can be relevant but unrealistic for a business with limited time or budget.
 
-**Decision:** My business partner and I jointly approved a resource-aware planning approach. Work should be recommended only when its requirements and dependencies can reasonably be met. Where constraints prevent execution, provide appropriate guidance or defer work rather than inventing a plan.
+**Decision:** My partner at Visentiq and I jointly approved a resource-aware planning approach. Work should be recommended only when its requirements and dependencies can reasonably be met. Where constraints prevent execution, provide appropriate guidance or defer work rather than inventing a plan.
 
 **Outcome:** A bounded planning experience was implemented and tested against fictional scenarios including limited-resource and zero-capacity cases.
 
@@ -92,7 +92,7 @@ flowchart LR
 
 **Challenge:** Technically functional software is not automatically ready for external customer testing.
 
-**Decision:** My business partner and I approved a separately scoped, protected internal rehearsal with fictional data and defined acceptance criteria. External access remained subject to separate approval and governance requirements.
+**Decision:** My partner at Visentiq and I approved a separately scoped, protected internal rehearsal with fictional data and defined acceptance criteria. External access remained subject to separate approval and governance requirements.
 
 **Outcome:** The reviewed deployment was verified against its source version, fictional scenarios were exercised and access and data-handling restrictions were checked.
 
@@ -111,8 +111,8 @@ Development and technical review involve AI-assisted workflows, so the split is 
 
 | Mine | AI-assisted |
 | --- | --- |
-| Defined feature scope and agreed expected behaviour with my business partner | Helped develop proposals and compare options |
-| Made product and release decisions jointly with my business partner | Reviewed the implementation and flagged issues; I decided what to act on |
+| Defined feature scope and agreed expected behaviour with my partner at Visentiq | Helped develop proposals and compare options |
+| Made product and release decisions jointly with my partner at Visentiq | Reviewed the implementation and flagged issues; I decided what to act on |
 | Set up and tested a protected internal preview, including access controls | Guided setup and checked the deployed configuration |
 | Tested fictional end-to-end scenarios by hand and checked the results against expected behaviour | Helped troubleshoot errors and check outputs |
 
