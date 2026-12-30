@@ -2,7 +2,7 @@
 
 **Oluwafayobami Aiyegbusi | Product Manager | B2B SaaS & Digital Delivery**
 
-A portfolio of real product and commercial work covering customer discovery, product strategy, business analysis, prioritisation, requirements, delivery and validation. Retrospective examples and future measures are explicitly labelled; confidential company material and personal customer data are excluded.
+A portfolio of product and commercial work covering customer discovery, product strategy, business analysis, prioritisation, requirements, delivery and validation. Retrospective examples and planned measures are labelled as such; confidential company material and personal customer data are excluded.
 
 ## Selected work
 

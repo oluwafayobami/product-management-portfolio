@@ -13,7 +13,14 @@ Visentiq is a marketing decision and planning product designed to help small bus
 
 I own product and technical delivery within the agreed product strategy, collaborating on major roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, business rules, user journeys, acceptance criteria, technical reviews, testing and release readiness.
 
-I contribute to research interpretation, competitive analysis and product governance. Development and technical review involve AI-assisted workflows; I distinguish my product decisions, approvals and hands-on checks from automated or assisted implementation work.
+I contribute to research interpretation, competitive analysis and product governance. Development and technical review involve AI-assisted workflows, so the split below is explicit.
+
+| Mine | AI-assisted |
+| --- | --- |
+| Product requirements, scope and acceptance criteria | Drafting and generating implementation code |
+| Approving product decisions and trade-offs | Producing first-pass tests and documentation |
+| Reviewing pull requests against approved behaviour | Suggesting edge cases for review |
+| Hands-on internal testing and release-readiness checks | |
 
 ## Discovery and problem validation
 
@@ -50,7 +57,7 @@ We deferred functionality that was not essential to testing the initial value pr
 
 **Decision:** I approved a targeted change to preserve valid answers when unrelated information changed, while requiring reassessment when relevant information became outdated.
 
-**Outcome:** The change was merged following regression testing. Recorded validation included 1,168 passing automated tests across 83 files. This is implementation-verification evidence, not measured customer satisfaction.
+**Outcome:** The change was merged following regression testing. The automated regression suite passed. This is implementation-verification evidence, not measured customer satisfaction.
 
 ### 3. Separate internal validation from customer release
 
