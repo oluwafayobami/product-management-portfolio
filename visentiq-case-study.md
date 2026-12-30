@@ -11,7 +11,7 @@ Visentiq is a marketing decision and planning product designed to help small bus
 
 ## My contribution
 
-I own product and technical delivery within the agreed product strategy, collaborating on major roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, business rules, user journeys, acceptance criteria, technical reviews, testing and release readiness.
+I own product delivery and technical verification within the strategy agreed with the product owner, collaborating on major roadmap, scope and commercial decisions. My responsibilities include product requirements, MVP definition, backlog prioritisation, business rules, user journeys, acceptance criteria, technical reviews, testing and release readiness.
 
 I contribute to research interpretation, competitive analysis and product governance. Development and technical review involve AI-assisted workflows, so the split below is explicit.
 
@@ -47,7 +47,7 @@ We deferred functionality that was not essential to testing the initial value pr
 
 **Challenge:** A recommendation can be relevant but unrealistic for a business with limited time or budget.
 
-**Decision:** We jointly approved a resource-aware planning approach. Work should be recommended only when its requirements and dependencies can reasonably be met. Where constraints prevent execution, provide appropriate guidance or defer work rather than inventing a plan.
+**Decision:** The product owner and I jointly approved a resource-aware planning approach. Work should be recommended only when its requirements and dependencies can reasonably be met. Where constraints prevent execution, provide appropriate guidance or defer work rather than inventing a plan.
 
 **Outcome:** A bounded planning experience was implemented and tested against fictional scenarios including limited-resource and zero-capacity cases.
 
