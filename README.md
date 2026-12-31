@@ -6,7 +6,7 @@ A portfolio of product and commercial work covering customer discovery, product 
 
 ## At a glance
 
-- Ran an e-commerce business (2018–2022). Recovered, partial invoice records show 183 distinct invoice references between April 2020 and June 2021.
+- Ran an e-commerce business (2018–2022) across 100+ SKUs. Owner-reported results include 30% revenue growth within six months and a 25% conversion increase; recovered, partial invoice records show 183 distinct invoice references between April 2020 and June 2021.
 - Used a 78-response exploratory survey (74 retained) to help narrow the Visentiq MVP; it is not a demand estimate.
 - Took Visentiq from research to a protected internal preview, verified with fictional scenarios.
 
@@ -15,7 +15,7 @@ A portfolio of product and commercial work covering customer discovery, product 
 | Case study | Focus | Stage |
 | --- | --- | --- |
 | [Visentiq — From discovery to MVP validation](visentiq-case-study.md) | B2B SaaS, research-led scope, product decisions, technical delivery and release readiness | Early-stage product, internal validation |
-| [Rainbow Chaussure Plus — Checkout and order operations](#case-study-01-rainbow-chaussure-plus) | E-commerce, customer journeys, order tracking, automation and commercial metrics | Historical commercial experience |
+| [Rainbow Chaussure Plus — Commerce and operations](#case-study-01-rainbow-chaussure-plus) | E-commerce, supply chain, checkout and payments, CRM and commercial metrics | Historical commercial experience |
 
 **Start with [Visentiq](visentiq-case-study.md)** for evidence of product ownership, documented trade-offs, requirements and release verification. The case includes a reconstructed journey, acceptance criteria and an internal release-readiness summary.
 
@@ -31,13 +31,13 @@ Reconstructed, simplified examples of how I work. Not copies of internal documen
 
 ## Case study 01: Rainbow Chaussure Plus
 
-### Improving e-commerce checkout and order operations
+### Improving commerce and operations in an e-commerce business
 
 **Role:** Founder & Owner | **Period:** August 2018 – September 2022 | **Sector:** E-commerce / fashion retail
 
 ### Business context and problem
 
-Rainbow Chaussure Plus operated a fashion e-commerce business. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier coordination and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
+Rainbow Chaussure Plus operated a fashion, e-commerce and logistics business with 100+ SKUs. My responsibilities spanned customer acquisition and retention, pricing, payments, customer service, procurement, supplier QA, inventory and fulfilment. The product challenge was to make it easier for customers to complete purchases while reducing the operational work needed to manage orders.
 
 ### Documented commercial activity
 
@@ -49,12 +49,20 @@ Historical invoice exports recovered from the business contain **183 distinct in
 
 ### My contribution
 
-These describe what I worked on. The recovered records show activity, not the effect of these changes.
+These describe what I worked on. The recovered invoice records show activity only; the results below come from my own records as owner.
 
 - Simplified the checkout journey by reducing the number of steps.
 - Improved order tracking and introduced automation into order workflows.
 - Coordinated customer service, sales, suppliers and logistics to support fulfilment.
 - Worked on checkout and payment optimisation, customer relationship management and commercial performance.
+- Improved supplier and logistics processes, and built lifecycle CRM journeys in HubSpot and Salesforce Marketing Cloud.
+
+### Results (owner-reported)
+
+- Stock-outs down 18% and inventory turns up 22% after improving supplier and logistics processes.
+- Conversion up 25% and operational effort down 40% after streamlining checkout, payment and order-to-cash workflows.
+- 90-day retention up 12%, churn down 18% and repeat purchase up 15% from lifecycle CRM journeys.
+- 30% revenue growth within six months, coordinating Marketing, Finance, Logistics and external partners.
 
 The objective was to reduce friction for customers and repetitive work for the business, while keeping the payment and fulfilment journey reliable.
 
@@ -98,9 +106,9 @@ Useful guardrails include payment errors, duplicate orders, fulfilment delays an
 
 **Documented:** 183 distinct invoice references between April 2020 and June 2021, from partial, overlapping historical exports (see above).
 
-**My contribution, not measured:** the checkout, order-tracking and automation improvements are described from my experience. The recovered records do not include checkout analytics, so I have not calculated conversion, revenue growth or time saved, and I do not claim any.
+**Owner-reported:** the results listed above are from my own sales and operations records as founder and owner. They have not been independently audited, and the recovered invoice exports do not include the checkout analytics that would reproduce them. Treat them as my account of the outcomes, not as externally verified figures.
 
-**Next step:** the measurement framework above shows how those outcomes would be assessed once reconciled records exist. No customer records or financial reports are published.
+**Next step:** the measurement framework above shows how those outcomes would be reproduced from reconciled records. No customer records or financial reports are published.
 
 ### Skills demonstrated
 
