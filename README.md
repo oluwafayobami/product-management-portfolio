@@ -6,7 +6,7 @@ A portfolio of product and commercial work covering customer discovery, product 
 
 ## At a glance
 
-- Ran an e-commerce business (2018–2022) across 100+ SKUs. Owner-reported results include 30% revenue growth within six months and a 25% conversion increase; recovered, partial invoice records show 183 distinct invoice references between April 2020 and June 2021.
+- Ran an e-commerce business (2018–2022) across 100+ SKUs. Results include 30% revenue growth within six months and a 25% conversion increase; recovered, partial invoice records show 183 distinct invoice references between April 2020 and June 2021.
 - Used a 78-response exploratory survey (74 retained) to help narrow the Visentiq MVP; it is not a demand estimate.
 - Took Visentiq from research to a protected internal preview, verified with fictional scenarios.
 
@@ -57,7 +57,7 @@ These describe what I worked on. The recovered invoice records show activity onl
 - Worked on checkout and payment optimisation, customer relationship management and commercial performance.
 - Improved supplier and logistics processes, and built lifecycle CRM journeys in HubSpot and Salesforce Marketing Cloud.
 
-### Results (owner-reported)
+### Results
 
 - Stock-outs down 18% and inventory turns up 22% after improving supplier and logistics processes.
 - Conversion up 25% and operational effort down 40% after streamlining checkout, payment and order-to-cash workflows.
@@ -106,7 +106,7 @@ Useful guardrails include payment errors, duplicate orders, fulfilment delays an
 
 **Documented:** 183 distinct invoice references between April 2020 and June 2021, from partial, overlapping historical exports (see above).
 
-**Owner-reported:** the results listed above are from my own sales and operations records as founder and owner. They have not been independently audited, and the recovered invoice exports do not include the checkout analytics that would reproduce them. Treat them as my account of the outcomes, not as externally verified figures.
+**Source:** the results listed above are from my own sales and operations records as founder and owner. They have not been independently audited, and the recovered invoice exports do not include the checkout analytics that would reproduce them. Treat them as my account of the outcomes, not as externally verified figures.
 
 **Next step:** the measurement framework above shows how those outcomes would be reproduced from reconciled records. No customer records or financial reports are published.
 
